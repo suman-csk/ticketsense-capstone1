@@ -1378,6 +1378,9 @@ def make_app(call=llm) -> FastAPI:
     @app.get("/healthz")
     def healthz():
         return {"status": "ok"}
+    @app.get("/")
+    def root():
+        return {"service": "TicketSense", "docs": "/docs", "health": "/healthz"}
     @app.post("/tickets", response_model=TicketOut)
     def tickets(body: TicketIn, response: Response) -> TicketOut:
         # A plain def: FastAPI runs it in a worker thread, so the synchronous model call does not block the loop.
