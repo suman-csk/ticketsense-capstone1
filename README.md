@@ -1,6 +1,6 @@
 # TicketSense: Capstone 1
 
-**Learner:** <Your Name>
+**Learner:** Suman Kumar Thakur
 
 TicketSense is a small LLM-based service for Kartly's order desk. For each customer message it labels the intent (one of 12 order-desk intents or `OTHER`), resolves routine tickets (`track_order`, `cancel_order`, `get_refund`, `track_refund`) with a tool-using agent that follows Kartly's written policy, and hands everything else to a human. It is served as a FastAPI app.
 
