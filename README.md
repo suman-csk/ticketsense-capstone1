@@ -53,4 +53,8 @@ Open `http://127.0.0.1:8000/docs` and try:
 
 ## Live URL
 
-_To be added after deployment._
+https://ticketsense-capstone1-hd9f.onrender.com
+
+Interactive API docs: https://ticketsense-capstone1-hd9f.onrender.com/docs
+
+The service runs on Render's Free instance, which sleeps when idle; the first request after a pause can take 30–60 seconds.
